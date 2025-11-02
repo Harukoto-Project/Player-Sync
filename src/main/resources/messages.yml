@@ -1,0 +1,51 @@
+plugin:
+  enabled: "PlayerSyncプラグインが有効化されました。"
+  disabled: "PlayerSyncプラグインが無効化されました。"
+  server-uuid: "サーバーUUID: {uuid}"
+  read-only-mode: "読み取り専用モード: {readOnly}"
+  auto-sync-interval: "自動同期間隔: {interval}秒"
+  encoding-setup-failed: "UTF-8エンコーディングの設定に失敗しました: {error}"
+
+database:
+  connection-established: "データベース接続が確立されました。"
+  connection-failed: "データベース接続に失敗しました: {error}"
+  connection-attempting: "データベースに接続を試みています: {host}:{port}/{database}"
+  connection-details: "接続詳細: Host={host}, Port={port}, Database={database}, User={user}"
+  table-created: "データベーステーブルが作成されました。"
+  table-creation-failed: "テーブル作成に失敗しました: {error}"
+  connection-closed: "データベース接続を閉じました。"
+  datasource-not-initialized: "データソースが初期化されていません。"
+
+player-data:
+  save-success: "プレイヤーデータを保存しました: {player} ({uuid})"
+  save-failed: "プレイヤーデータの保存に失敗しました: {error}"
+  load-success: "プレイヤーデータを読み込みました: {player} ({uuid})"
+  load-failed: "プレイヤーデータの読み込みに失敗しました: {error}"
+  inventory-size-mismatch: "インベントリサイズが一致しません。期待値: {expected}, 実際: {actual}"
+  inventory-size-corrected: "インベントリサイズを{size}に補正して適用しました。"
+  inventory-size-corrected-expanded: "インベントリサイズを{expected}に補正して適用しました（{actual}スロットから拡張）。"
+  inventory-applied: "読み込んだインベントリを適用しました（サイズ: {size}）"
+  inventory-deserialize-old-format: "インベントリのデシリアライズに失敗しました。データが古い形式の可能性があります。"
+  enderchest-invalid-size: "エンダーチェストのサイズが不正です。期待値: 27, 実際: {size}"
+  enderchest-data-details: "データサイズ: {dataSize}バイト。読み込まれたエンダーチェストサイズ: {size}"
+  enderchest-size-corrected: "エンダーチェストサイズを27に補正して適用しました。"
+  enderchest-size-corrected-expanded: "エンダーチェストサイズを27に補正して適用しました（{size}スロットから拡張）。"
+  enderchest-deserialize-old-format: "エンダーチェストのデシリアライズに失敗しました。データが古い形式の可能性があります。"
+
+inventory:
+  serialize-failed: "インベントリのシリアライズに失敗しました: {error}"
+  deserialize-failed: "インベントリのデシリアライズに失敗しました: {error}"
+  data-too-short: "データが短すぎます（最小4バイト必要）。データサイズ: {size}"
+  size-invalid: "読み込んだインベントリサイズが不正です: {length} (データサイズ: {dataSize}バイト)"
+  data-end-reached: "データの終端に達しました。インデックス: {index}/{total}, オフセット: {offset}, データサイズ: {dataSize}"
+  item-data-overflow: "アイテムデータがデータの終端を超えています。インデックス: {index}, アイテムサイズ: {itemSize}, オフセット: {offset}, データサイズ: {dataSize}"
+  item-deserialize-failed: "アイテムのデシリアライズに失敗しました: {error}"
+
+config:
+  invalid-uuid: "無効なUUID設定です。新しいUUIDを生成します。"
+
+messages:
+  utf8-load-failed: "UTF-8でファイルを読み込めませんでした。デフォルトエンコーディングで再試行します。"
+  resource-load-failed: "リソースファイルの読み込みに失敗しました: {error}"
+  message-not-found: "メッセージが見つかりません: {path}"
+

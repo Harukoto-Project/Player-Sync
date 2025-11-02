@@ -1,0 +1,10 @@
+name: PlayerSync
+version: '1.0.0'
+main: org.harukoto.playerSync.PlayerSync
+api: org.bukkit.plugin.java.JavaPlugin
+api-version: '1.21'
+prefix: PlayerSync
+load: STARTUP
+authors: [ Harukoto Project ]
+description: Synchronizes player data between servers.
+website: https://www.harukoto.jp/project/minecraft/player-sync/

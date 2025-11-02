@@ -1,0 +1,11 @@
+name: PlayerSync
+version: '${version}'
+main: org.harukoto.playerSync.PlayerSync
+api-version: '1.21'
+prefix: PlayerSync
+load: STARTUP
+authors: [ Harukoto Project ]
+description: Synchronizes player data between servers.
+website: https://www.harukoto.jp/project/minecraft/player-sync/
+folia-supported: false
+
